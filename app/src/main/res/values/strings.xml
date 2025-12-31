@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ToDo List App</string>
+    <string name="title_activity_about">About App</string>
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="task_details">Task Details</string>
+    <string name="action_settings">Settings</string>
+</resources>

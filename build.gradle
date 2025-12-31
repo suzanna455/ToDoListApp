@@ -1,0 +1,22 @@
+// Top-level build file (Project level) – النسخة النهائية والنظيفة تمامًا (2025)
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+plugins {
+    // أحدث إصدار مستقر (يناير 2025)
+    id 'com.android.application' version '8.13.1' apply false
+    id 'com.android.library' version '8.13.1' apply false
+
+    // Kotlin plugin (محتاجه حتى لو المشروع Java بس عشان Room يشتغل مع annotationProcessor)
+    id 'org.jetbrains.kotlin.android' version '1.9.24' apply false
+}
+
+// حل مشكلة buildDir is deprecated في Gradle 8.13+
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory.get()
+}

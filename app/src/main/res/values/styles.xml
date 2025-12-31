@@ -1,0 +1,17 @@
+<resources>
+
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primaryVariant</item>
+        <item name="colorAccent">@color/secondary</item>
+        <item name="android:buttonStyle">@style/MyButton</item>
+    </style>
+
+    <!-- Button style -->
+    <style name="MyButton" parent="Widget.AppCompat.Button">
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/buttonText</item>
+    </style>
+
+</resources>

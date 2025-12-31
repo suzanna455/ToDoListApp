@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الألوان الأساسية القياسية -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- الألوان اللي الـ Error كان بيطلبها (الحل هنا) -->
+    <!-- ده اللون اللي كان ناقص المرة دي -->
+    <color name="primary">#6200EE</color>
+
+    <!-- ودول اللي كانوا ناقصين المرة اللي فاتت -->
+    <color name="primaryVariant">#3700B3</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="buttonText">#FFFFFF</color>
+
+    <!-- ألوان خلفيات -->
+    <color name="gray_light">#F5F5F5</color>
+</resources>
